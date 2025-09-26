@@ -1,3 +1,7 @@
+/* Add top margin to contact form section */
+.contact-section {
+    margin-top: 48px;
+}
 .nav-item {
     margin-left: 25px;
     position: relative;
@@ -25,12 +29,56 @@
     transition: 0.2s;
 }
 .hero {
-    padding-bottom: 20px;
-    background-image: url('../img/herobackground.png');
-    background-size: cover;
+    padding-bottom:50px;
+    background-image: url('../img/herobackgroundw.jpg');
+    padding-top: 20px;
+
+
+
 }
-.img {
-    max-width: 250px;
-    height: auto;
-    border-radius: 5px 5px 5px 5px;
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    justify-content: center;
 }
+
+
+.container.text-center {
+    margin-bottom: 48px;
+}
+.container.text-center .card {
+    margin: 12px;
+    flex: 1 1 300px;
+    min-width: 280px;
+    max-width: 350px;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+.card-body {
+    text-align: center;
+}
+.card-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.card-text {
+    font-size: 1rem;
+    color: #555;
+}   
+.container{
+    margin-top: 48px;
+    padding-bottom: 48px;
+}
+.card-img-top {
+    max-width: 300px;
+    object-fit: cover
+
+}
+

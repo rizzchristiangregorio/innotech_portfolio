@@ -8,9 +8,11 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <link rel="icon" href="/img/favicon.ico">
+    <link rel="icon" href="img/favicon.ico">
 </head>
-<body><nav class="navbar navbar-expand-lg bg-body-tertiary" data-bs-theme="dark">
+<body><nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top
+
+" data-bs-theme="dark">
   <div class="container-fluid">
         <a class="navbar-brand" href="#">
       <img src="img/logo.png" alt="Logo" width="32" height="32" class="d-inline-block align-text-top">
@@ -37,53 +39,141 @@
   </div>
   </div>
 </nav>
+<section id="home">
   <div class="hero px-4 pt-1 my-5 text-center border-bottom">
     <img src="img/favicon.png" alt="Hero Image" width="150" height="150" class="d-inline-block align-text-top mb-4">
     <h1 class="display-4 fw-bold">Welcome to InnoTech Solutions</h1>
     <div class="col-lg-6 mx-auto">
-      <h3> Let's Innovate Together</h3>
+      <h3>Let's Innovate Together</h3>
       <p class="lead mb-4">Success is our only option.</p>
       
       <div class="d-grid gap-2 d-sm-flex justify-content-sm-center mb-5">
-        <button type="button" class="btn btn-light fw-bold">Learn More</button>
+      <a href="https://rizzchristiangregorio.github.io/IT55---Activity-1.1/Innotech.pdf" target="_blank" <button type="button" class="btn btn-dark fw-bold">Learn More</button></a>
       </div>
     </div>
   </div>
-<div class="container text-center">
-  <div class="row">
-    <div class="col">
+</section>
+
+
+<section id="services">
+<h1 class="table-title text-center">Our Services</h1>
+<p class="card-text text-center">This is what we bring to your tables</p>
+<div class="container text-center justify-content-sm-center">
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4 g-4 justify-content-center">
+    <div class="card">
+      <div class="card-body">
+        <img src="/img/customsoft.jpg" class="card-img-top" alt="customsoftware">
+          <h3 class="card-title">Custom Software Development</h3>
+          <p class="card-text">Can't find a tool that meets your specific needs? We can create it with our expert IT team of developers and innovators.</p>
+        </div>
+    </div>
+    <div class="card">
+      <div class="card-body">
+        <img src="/img/customware.jpg" class="card-img-top" alt="customhardware">
+            <h3 class="card-title">Custom Hardware Development</h3>
+            <p class="card-text">Need specialized hardware for your business or project? Our team designs and builds custom hardware solutions tailored to your unique requirements.</p>
+        </div>
+    </div>
       <div class="card">
         <div class="card-body">
-          
-          <h1 class="table-title">Our Services</h1>
-          <p class="card-text">This is what we bring to your tables</p>
-          
-          <div>
+            <img src="/img/thesis.jpg" class="card-img-top" alt="thesis">
+            <h3 class="card-title">Research Thesis & Capstone Support</h3>
+            <p class="card-text">We help students and researchers bring their ideas to life with our expert thesis and capstone project support.</p>
+        </div>
+      </div>
+        <div class="card">
+          <div class="card-body">
+            <img src="/img/datarecovery.jpg" class="card-img-top" alt="recovery">
+            <h3 class="card-title">Data Backup and Recovery</h3>
+            <p class="card-text">Information is important, that's why we are here as IT professionals.  Count on us for reliable backup and fast recovery when it matters most.</p>
+          </div>
+      </div>
+  </div>
+</div>
+</section>
+<hr class="my-5 border-2 border-secondary">
+<section id="portfolio">
+<h2 class="text-center px-4 pt-1 my-3"> Portfolio </h2>
+<p class="card-text text-center">This is what we developed and help innovate</p>
+<div class="container text-center justify-content-sm-center">
+  <div class="card">
+    <div class="card-body">
+      <img src="/img/port1.jpg" class="card-img-top" alt="port1">
+        <h3 class="card-title">LeApp: LeBron's Personal Messaging App</h3>
+        <p class="card-text">LeBron's "layup" to privacy and needs that redefines secure, elite communication</p>
+  
+      </div>
+  </div>
+    <div class="card">
+      <div class="card-body">
+          <img src="/img/port2.jpg" class="card-img-top" alt="port2">
+          <h3 class="card-title">Jolli-bot: Jollibee© Server Bot</h3>
+          <p class="card-text">Jollibee meets innovation, enhancing service with real-time tracking and custom software</p>
+      </div>
     </div>
-      <div class="card" style="width: 18rem;">
-        <img src="/img/customsoftware.jpg" class="card-img-top" alt="customsoftware">
+      <div class="card">
         <div class="card-body">
-          <h3 class="card-title">Custom Software Development</h3>
-          <p class="card-text">Couldn't find a tool that can help you specifically? We can create it with our expert IT team of developers and innovators</p>
-
+          <img src="/img/port3.jpg" class="card-img-top" alt="port3">
+          <h3 class="card-title">Adidas Footprint: Adidas 3D Porting Software</h3>
+          <p class="card-text">Cutting-edge 3D porting software for Adidas, driving innovation from mind to toe</p>
+        </div>
+    </div>
+      <div class="card">
+        <div class="card-body">
+          <img src="/img/port5.jpg" class="card-img-top" alt="port5">
+          <h3 class="card-title">Beats by Dre - Model SHADYXV: Next-Gen Wearable Audio</h3>
+          <p class="card-text">Experience audio like never before, hear music and calls clearly without placing anything in your ears thanks to advanced bone conduction and directional audio technology.</p>
+        </div>
         </div>
         <div class="card">
-        <div class="card-body">
-          <h3 class="card-title">Research Thesis & Capstone Support</h6>
-          <p class="card-text">We help students and researchers bring their ideas to life with our expert thesis and capstone project support.</p>
+          <div class="card-body">
+            <img src="/img/port4.jpg" class="card-img-top" alt="thesis-ryan-gosling">
+            <h3 class="card-title">How Ryan Gosling's Presence on the Internet Can Teach Us to Help Shape and Innovate as a Society</h3>
+            <p class="card-text">A unique thesis project supported by InnoTech Solutions' Research Thesis & Capstone Support service, exploring how digital personas like Ryan Gosling's influence online culture and inspire innovation in society.</p>
+          </div>
         </div>
+</div>
+</section>
+<hr class="my-5 border-2 border-secondary">
+<section id="contact">
+<h2 class="text-center px-4 pt-1 my-3"> Contact Us </h2>
+<div class="container text-center justify-content-sm-center">
+<form class="needs-validation" novalidate>
+  <div class="row g-3">
+    <div class="col-12 col-md-6">
+      <label for="nameInput" class="form-label"><i class="bi bi-file-person"></i> Name</label>
+      <input type="text" class="form-control" id="nameInput" placeholder="Enter your name" required>
+      <div class="invalid-feedback">
+        Please enter your name.
       </div>
-      <div class="card">
-        <div class="card-body">
-          <h3 class="card-title"></h3>
-          <h3 class="card-title">Data Backup and Recovery</h3>
-          <p class="card-text">Information is important, that's why we are here the ITs.  Count on us for reliable backup and fast recovery when it matters most.</p>
-        </div>
+    </div>
+    <div class="col-12 col-md-6">
+      <label for="emailInput" class="form-label"><i class="bi bi-envelope-at"></i> Email address</label>
+      <input type="email" class="form-control" id="emailInput" placeholder="Enter your email" required>
+      <div class="invalid-feedback">
+        Please enter a valid email address.
       </div>
+    </div>
+    <div class="col-12">
+      <label for="messageInput" class="form-label"><i class="bi bi-chat-dots"></i> Message</label>
+      <textarea class="form-control" id="messageInput" rows="5" placeholder="Enter your message" required></textarea>
+      <div class="invalid-feedback">
+        Please enter a message.
+      </div>
+    </div>
+    <div class="col-12 text-center text-md-start">
+      <button type="submit" class="btn btn-primary px-4">Submit</button>
+    </div>
+  </div>
+</form>
+</div>
+</section>
 
-    
 
-
-
+<footer class="bg-dark text-white text-center py-3 mt-4">
+  <p>&copy; 2025 InnoTech Solutions. All rights reserved.</p>
+  <a href="https://www.facebook.com/rizzchristian.bolivargregorio" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+  <a href="https://x.com/RitzShady56" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+</footer>
 </body>
 </html>
